@@ -6,7 +6,7 @@
 
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
-[Portfolio](https://kiwizitos.vercel.app)
+[**Open the site**](https://codbox.netlify.app/) · [Portfolio](https://kiwizitos.vercel.app)
 
 ![Type](https://img.shields.io/badge/project-study-9B9B9B?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-web-E44D26?style=flat-square)
