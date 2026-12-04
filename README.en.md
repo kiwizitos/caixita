@@ -42,6 +42,10 @@ Just open `index.html` in a browser.
 
 Group project by three students: Isabela (copywriting), Matheus Pinheiro (front-end) and Yasmin (back-end).
 
+## License
+
+All rights reserved by the group's authors. The code is public for reference only. See [LICENSE](LICENSE).
+
 ---
 
 <sub>Made by **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) and classmates · [Portfolio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>

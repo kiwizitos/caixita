@@ -40,6 +40,10 @@ Basta abrir o `index.html` no navegador.
 
 Projeto em grupo de três estudantes: Isabela (redação), Matheus Pinheiro (front-end) e Yasmin (back-end).
 
+## Licença
+
+Todos os direitos reservados aos autores do grupo. O código está público só para consulta. Veja [LICENSE](LICENSE).
+
 ---
 
 <sub>Feito por **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) e colegas · [Portfólio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>
